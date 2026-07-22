@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Tournament Bracket Maker</title>
+    <link rel="stylesheet" href="tournament-bracket-maker.css">
+  </head>
+  <body>
+    <h1>Eight Man Tournament Bracket</h1>
+    <h2>Run Your Custom Eight Man Tournament</h2>
+
+    
+
+   <!--Removed select element to just show what is finished in the project as other tournament brackets are a work in progress 
+    Test
+   <div> 
+    <label for="number-of-part">Number of Participants:</label>
+    <select name="bracket-size" id="bracketSizeSelect">
+      <option value="">--Choose Number of Participants</option>
+      <option value="4">4</option>
+      <option value="6">6</option>
+      <option value="8">8</option>
+      <option value="10">10</option>
+      <option value="12">12</option>
+    </select>
+    </div>
+
+  <br>
+
+  <div id="generateBracket">
+
+  </div>-->
+
+<form action="">
+  <input type="text" oninput="this.value = this.value.toUpperCase()" id="playerInput"><button id="addPlayer">submit</button>
+  <div id="contenderList" class="contender-list"></div>
+</form>
+
+  <br>
+
+<div id="createBracket">
+  <div class="main-bracket">
+    <div class="rounds first-round">
+        <div class="tournament-seeds">
+            <p id="match1Player1" class="player-slot"
+            data-match="0"
+            data-player="1"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="0"
+              data-player="1"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match1Player2" class="player-slot"
+            data-match="0"
+            data-player="2"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="0"
+              data-player="2"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match2Player1" class="player-slot"
+            data-match="1"
+            data-player="1"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="1"
+              data-player="1"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match2Player2" class="player-slot"
+            data-match="1"
+            data-player="2"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="1"
+              data-player="2"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match3Player1" class="player-slot"
+            data-match="2"
+            data-player="1"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="2"
+              data-player="1"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match3Player2" class="player-slot"
+            data-match="2"
+            data-player="2"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="2"
+              data-player="2"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match4Player1" class="player-slot"
+            data-match="3"
+            data-player="1"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="3"
+              data-player="1"
+              data-round="1"
+            >Won</button>
+        </div>
+
+        <div class="tournament-seeds">
+            <p id="match4Player2" class="player-slot"
+            data-match="3"
+            data-player="2"
+            data-round="1"
+            ></p>
+            <button class="winnerButton"
+              data-match="3"
+              data-player="2"
+              data-round="1"
+              >Won</button>
+        </div>
+    </div>
+      <div class="rounds second-round">
+        <div class="tournament-seeds">
+          <p id="match5Player1"
+          class="player-slot"
+          data-match="0"
+          data-player="1"
+          data-round="2"
+          ></p>
+          <button
+            class="winnerButton"
+            data-match="0"
+            data-player="1"
+            data-round="2"          
+          >Won</button>
+        </div>
+        <div id="seperator"></div>
+        <div class="tournament-seeds">
+          <p id="match5Player2"
+          class="player-slot"
+          data-match="0"
+          data-player="2"
+          data-round="2"
+          ></p>
+          <button
+            class="winnerButton"
+            data-match="0"
+            data-player="2"
+            data-round="2"
+          >Won</button>
+        </div>
+        <div id="seperator"></div>
+        <div class="tournament-seeds">
+          <p id="match6Player1"
+          class="player-slot"
+          data-match="1"
+          data-player="1"
+          data-round="2"
+          ></p>
+          <button
+            class="winnerButton"
+            data-match="1"
+            data-player="1"
+            data-round="2"
+          >Won</button>
+        </div>
+        <div id="seperator"></div>
+        <div class="tournament-seeds">
+          <p id="match6Player2"
+          class="player-slot"
+          data-match="1"
+          data-player="2"
+          data-round="2"
+          ></p>
+          <button
+            class="winnerButton"
+            data-match="1"
+            data-player="2"
+            data-round="2"
+          >Won</button>
+        </div>
+      </div>
+        <div class="rounds final-round">
+        <div class="tournament-seeds">
+          <p id="finalPlayer1"
+          class="player-slot"
+          data-match="0"
+          data-player="1"
+          data-round="3"  
+          ></p>
+          <button
+            class="winnerButton"
+            data-match="0"
+            data-player="1"
+            data-round="3"  
+          >Finals</button>
+        </div>
+        <div id="finals-seperator"></div>
+        <div class="tournament-seeds">
+          <p id="finalPlayer2"
+          class="player-slot"
+          data-match="0"
+          data-player="2"
+          data-round="3"  
+          ></p>
+          <button
+            class="winnerButton"
+            data-match="0"
+            data-player="2"
+            data-round="3"  
+          >Finals</button>
+        </div>
+    </div>
+    <div class="rounds tournament-winner">
+        <div    class="tournament-seeds">
+          <p id="champion"></p>
+          <button>Winner</button>
+        </div>
+    </div>
+    <div>
+      <button id="resetTournament">
+        Reset Tournament
+      </button>
+    </div>
+  </div>
+
+
+  </div>
+  </body>
+  <script src="tournament-project.js"></script>
+  </body>
+</html>
