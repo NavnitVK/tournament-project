@@ -1,0 +1,1 @@
+A tournament bracket generator built with HTML, CSS and JavaScript. Users can enter players, generate an 8-player bracket, progress winners through each round, and store player data using local storage.
